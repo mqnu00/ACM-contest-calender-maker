@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1795837445,
-    "refreshTimeCH": "2026-11-28 11:44:05",
+    "refreshTimeStamp": 1795920673,
+    "refreshTimeCH": "2026-11-29 10:51:13",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -11,12 +11,12 @@
     ],
     "contests": [
         {
-            "oj": "atcoder",
-            "name": "AtCoder Beginner Contest 486",
-            "stime": 1795867200,
-            "etime": 1795873200,
-            "dtime": 6000,
-            "link": "https://atcoder.jp/contests/abc486"
+            "oj": "luogu",
+            "name": "NOIP 2026 自测（民间数据）",
+            "stime": 1795843800,
+            "etime": 1796448600,
+            "dtime": 604800,
+            "link": "https://www.luogu.com.cn/contest/376524"
         },
         {
             "oj": "leetcode",
@@ -123,6 +123,14 @@
             "link": "https://codeforces.com/contest/2282"
         },
         {
+            "oj": "luogu",
+            "name": "【LGR-321-Div.2】洛谷 12 月月赛 II & ICerOI R2",
+            "stime": 1797055200,
+            "etime": 1797073200,
+            "dtime": 18000,
+            "link": "https://www.luogu.com.cn/contest/301310"
+        },
+        {
             "oj": "atcoder",
             "name": "AtCoder Beginner Contest 488",
             "stime": 1797076800,
@@ -145,6 +153,14 @@
             "etime": 1797174000,
             "dtime": 10800,
             "link": "https://atcoder.jp/contests/agc080"
+        },
+        {
+            "oj": "luogu",
+            "name": "2026 年 WHFPC 武汉地区联合新生赛（重现赛）",
+            "stime": 1797656400,
+            "etime": 1797674400,
+            "dtime": 18000,
+            "link": "https://www.luogu.com.cn/contest/376336"
         },
         {
             "oj": "atcoder",
