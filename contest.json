@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1795920673,
-    "refreshTimeCH": "2026-11-29 10:51:13",
+    "refreshTimeStamp": 1796008138,
+    "refreshTimeCH": "2026-11-30 11:08:58",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -19,36 +19,12 @@
             "link": "https://www.luogu.com.cn/contest/376524"
         },
         {
-            "oj": "leetcode",
-            "name": "Weekly Contest 530",
-            "stime": 1795919400,
-            "etime": 1795924800,
-            "dtime": 5400,
-            "link": "https://leetcode.cn/contest/weekly-contest-530"
-        },
-        {
-            "oj": "nowcoder",
-            "name": "2026年CCPC新疆维吾尔自治区大学生程序设计竞赛",
-            "stime": 1795924800,
-            "etime": 1795942800,
-            "dtime": 18000,
-            "link": "https://ac.nowcoder.com/acm/contest/142934"
-        },
-        {
-            "oj": "atcoder",
-            "name": "AtCoder Heuristic Contest 075",
-            "stime": 1795946400,
-            "etime": 1795960800,
-            "dtime": 14400,
-            "link": "https://atcoder.jp/contests/ahc075"
-        },
-        {
-            "oj": "nowcoder",
-            "name": "牛客周赛 Round 172",
-            "stime": 1795950000,
-            "etime": 1795957200,
-            "dtime": 7200,
-            "link": "https://ac.nowcoder.com/acm/contest/144191"
+            "oj": "luogu",
+            "name": "NOIP.zip",
+            "stime": 1795961700,
+            "etime": 1796472000,
+            "dtime": 510300,
+            "link": "https://www.luogu.com.cn/contest/376966"
         },
         {
             "oj": "codeforces",
