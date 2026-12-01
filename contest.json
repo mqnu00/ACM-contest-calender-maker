@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1796008138,
-    "refreshTimeCH": "2026-11-30 11:08:58",
+    "refreshTimeStamp": 1796120712,
+    "refreshTimeCH": "2026-12-01 18:25:12",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -17,14 +17,6 @@
             "etime": 1796448600,
             "dtime": 604800,
             "link": "https://www.luogu.com.cn/contest/376524"
-        },
-        {
-            "oj": "luogu",
-            "name": "NOIP.zip",
-            "stime": 1795961700,
-            "etime": 1796472000,
-            "dtime": 510300,
-            "link": "https://www.luogu.com.cn/contest/376966"
         },
         {
             "oj": "codeforces",
@@ -67,6 +59,14 @@
             "link": "https://leetcode.cn/contest/biweekly-contest-197"
         },
         {
+            "oj": "codeforces",
+            "name": "Codeforces Round 1139 (Div. 2)",
+            "stime": 1796481300,
+            "etime": 1796488500,
+            "dtime": 7200,
+            "link": "https://codeforces.com/contest/2294"
+        },
+        {
             "oj": "leetcode",
             "name": "Weekly Contest 531",
             "stime": 1796524200,
@@ -81,6 +81,14 @@
             "etime": 1796549400,
             "dtime": 12600,
             "link": "https://www.luogu.com.cn/contest/368856"
+        },
+        {
+            "oj": "nowcoder",
+            "name": "牛客周赛 Round 173",
+            "stime": 1796554800,
+            "etime": 1796562000,
+            "dtime": 7200,
+            "link": "https://ac.nowcoder.com/acm/contest/145137"
         },
         {
             "oj": "codeforces",
@@ -99,6 +107,14 @@
             "link": "https://codeforces.com/contest/2282"
         },
         {
+            "oj": "nowcoder",
+            "name": "牛客练习赛161",
+            "stime": 1796986800,
+            "etime": 1796995800,
+            "dtime": 9000,
+            "link": "https://ac.nowcoder.com/acm/contest/145169"
+        },
+        {
             "oj": "luogu",
             "name": "【LGR-321-Div.2】洛谷 12 月月赛 II & ICerOI R2",
             "stime": 1797055200,
@@ -113,6 +129,14 @@
             "etime": 1797082800,
             "dtime": 6000,
             "link": "https://atcoder.jp/contests/abc488"
+        },
+        {
+            "oj": "leetcode",
+            "name": "Weekly Contest 532",
+            "stime": 1797129000,
+            "etime": 1797134400,
+            "dtime": 5400,
+            "link": "https://leetcode.cn/contest/weekly-contest-532"
         },
         {
             "oj": "luogu",
@@ -131,12 +155,28 @@
             "link": "https://atcoder.jp/contests/agc080"
         },
         {
+            "oj": "nowcoder",
+            "name": "牛客小白月赛142",
+            "stime": 1797591600,
+            "etime": 1797598800,
+            "dtime": 7200,
+            "link": "https://ac.nowcoder.com/acm/contest/145170"
+        },
+        {
             "oj": "luogu",
             "name": "2026 年 WHFPC 武汉地区联合新生赛（重现赛）",
             "stime": 1797656400,
             "etime": 1797674400,
             "dtime": 18000,
             "link": "https://www.luogu.com.cn/contest/376336"
+        },
+        {
+            "oj": "leetcode",
+            "name": "Biweekly Contest 198",
+            "stime": 1797690600,
+            "etime": 1797696000,
+            "dtime": 5400,
+            "link": "https://leetcode.cn/contest/biweekly-contest-198"
         },
         {
             "oj": "atcoder",

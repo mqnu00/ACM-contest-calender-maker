@@ -26,4 +26,18 @@ DTEND:20261206T120000
 UID:Weekly Contest 531
 DESCRIPTION:https://leetcode.cn/contest/weekly-contest-531
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weekly Contest 532
+DTSTART:20261213T103000
+DTEND:20261213T120000
+UID:Weekly Contest 532
+DESCRIPTION:https://leetcode.cn/contest/weekly-contest-532
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Biweekly Contest 198
+DTSTART:20261219T223000
+DTEND:20261220T000000
+UID:Biweekly Contest 198
+DESCRIPTION:https://leetcode.cn/contest/biweekly-contest-198
+END:VEVENT
 END:VCALENDAR

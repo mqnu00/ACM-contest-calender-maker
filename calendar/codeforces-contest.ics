@@ -20,6 +20,13 @@ UID:Kotlin Heroes: Practice 15
 DESCRIPTION:https://codeforces.com/contest/2286
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Codeforces Round 1139 (Div. 2)
+DTSTART:20261205T223500
+DTEND:20261206T003500
+UID:Codeforces Round 1139 (Div. 2)
+DESCRIPTION:https://codeforces.com/contest/2294
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ICPC 2026 Online Challenge 2 powered by Huawei
 DTSTART:20261208T190000
 DTEND:20261222T190000
