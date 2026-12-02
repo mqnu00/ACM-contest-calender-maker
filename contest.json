@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1796120712,
-    "refreshTimeCH": "2026-12-01 18:25:12",
+    "refreshTimeStamp": 1796231740,
+    "refreshTimeCH": "2026-12-03 01:15:40",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -147,6 +147,14 @@
             "link": "https://www.luogu.com.cn/contest/372249"
         },
         {
+            "oj": "nowcoder",
+            "name": "牛客周赛 Round 174",
+            "stime": 1797159600,
+            "etime": 1797166800,
+            "dtime": 7200,
+            "link": "https://ac.nowcoder.com/acm/contest/145255"
+        },
+        {
             "oj": "atcoder",
             "name": "AtCoder Grand Contest 080",
             "stime": 1797163200,
@@ -188,11 +196,35 @@
         },
         {
             "oj": "atcoder",
+            "name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+            "stime": 1798286400,
+            "etime": 1798292400,
+            "dtime": 6000,
+            "link": "https://atcoder.jp/contests/abc490"
+        },
+        {
+            "oj": "atcoder",
             "name": "AtCoder Grand Contest 081",
             "stime": 1798372800,
             "etime": 1798383600,
             "dtime": 10800,
             "link": "https://atcoder.jp/contests/agc081"
+        },
+        {
+            "oj": "luogu",
+            "name": "Math×Girl³ Goodbye 2026!",
+            "stime": 1798689600,
+            "etime": 1799157600,
+            "dtime": 468000,
+            "link": "https://www.luogu.com.cn/contest/363450"
+        },
+        {
+            "oj": "atcoder",
+            "name": "AtCoder Beginner Contest 491",
+            "stime": 1798891200,
+            "etime": 1798897200,
+            "dtime": 6000,
+            "link": "https://atcoder.jp/contests/abc491"
         },
         {
             "oj": "atcoder",
