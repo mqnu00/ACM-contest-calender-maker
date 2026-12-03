@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1796231740,
-    "refreshTimeCH": "2026-12-03 01:15:40",
+    "refreshTimeStamp": 1796332864,
+    "refreshTimeCH": "2026-12-04 05:21:04",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -12,10 +12,10 @@
     "contests": [
         {
             "oj": "luogu",
-            "name": "NOIP 2026 自测（民间数据）",
+            "name": "NOIP 2026 自测（官方数据）",
             "stime": 1795843800,
-            "etime": 1796448600,
-            "dtime": 604800,
+            "etime": 1796880600,
+            "dtime": 1036800,
             "link": "https://www.luogu.com.cn/contest/376524"
         },
         {
