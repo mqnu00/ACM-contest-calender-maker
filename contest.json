@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1796381784,
-    "refreshTimeCH": "2026-12-04 18:56:24",
+    "refreshTimeStamp": 1796440913,
+    "refreshTimeCH": "2026-12-05 11:21:53",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -25,14 +25,6 @@
             "etime": 1796740200,
             "dtime": 604800,
             "link": "https://codeforces.com/contest/2286"
-        },
-        {
-            "oj": "nowcoder",
-            "name": "牛客小白月赛141",
-            "stime": 1796382000,
-            "etime": 1796389200,
-            "dtime": 7200,
-            "link": "https://ac.nowcoder.com/acm/contest/144700"
         },
         {
             "oj": "luogu",
