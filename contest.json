@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1796612461,
-    "refreshTimeCH": "2026-12-07 11:01:01",
+    "refreshTimeStamp": 1796714738,
+    "refreshTimeCH": "2026-12-08 15:25:38",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -44,7 +44,7 @@
         },
         {
             "oj": "codeforces",
-            "name": "Codeforces Round (Div. 3)",
+            "name": "Codeforces Round 1140 (Div. 3)",
             "stime": 1796999700,
             "etime": 1797007800,
             "dtime": 8100,
@@ -57,6 +57,14 @@
             "etime": 1797073200,
             "dtime": 18000,
             "link": "https://www.luogu.com.cn/contest/301310"
+        },
+        {
+            "oj": "luogu",
+            "name": "XHBOI Round 2",
+            "stime": 1797073200,
+            "etime": 1797085800,
+            "dtime": 12600,
+            "link": "https://www.luogu.com.cn/contest/339988"
         },
         {
             "oj": "atcoder",
@@ -107,6 +115,14 @@
             "link": "https://atcoder.jp/contests/agc080"
         },
         {
+            "oj": "codeforces",
+            "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
+            "stime": 1797258900,
+            "etime": 1797266100,
+            "dtime": 7200,
+            "link": "https://codeforces.com/contest/2293"
+        },
+        {
             "oj": "nowcoder",
             "name": "牛客小白月赛142",
             "stime": 1797591600,
@@ -145,6 +161,14 @@
             "etime": 1797774000,
             "dtime": 6000,
             "link": "https://atcoder.jp/contests/abc489"
+        },
+        {
+            "oj": "luogu",
+            "name": "Aboi Round 4 / 1225 欢乐赛！",
+            "stime": 1798189200,
+            "etime": 1798351200,
+            "dtime": 162000,
+            "link": "https://www.luogu.com.cn/contest/377095"
         },
         {
             "oj": "atcoder",

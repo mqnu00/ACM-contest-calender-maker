@@ -27,10 +27,10 @@ UID:Kotlin Heroes: Episode 15
 DESCRIPTION:https://codeforces.com/contest/2282
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Codeforces Round (Div. 3)
+SUMMARY:Codeforces Round 1140 (Div. 3)
 DTSTART:20261211T223500
 DTEND:20261212T005000
-UID:Codeforces Round (Div. 3)
+UID:Codeforces Round 1140 (Div. 3)
 DESCRIPTION:https://codeforces.com/contest/2295
 END:VEVENT
 BEGIN:VEVENT
@@ -41,5 +41,12 @@ DTEND:20261213T210500
 UID:2026-2027 ICPC\, NERC\, Northern Eurasia Finals (Unrated\, Online Mirr
  or\, ICPC Rules\, Teams Preferred)
 DESCRIPTION:https://codeforces.com/contest/2296
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Educational Codeforces Round 197 (Rated for Div. 2)
+DTSTART:20261214T223500
+DTEND:20261215T003500
+UID:Educational Codeforces Round 197 (Rated for Div. 2)
+DESCRIPTION:https://codeforces.com/contest/2293
 END:VEVENT
 END:VCALENDAR
