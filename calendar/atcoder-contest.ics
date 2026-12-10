@@ -36,6 +36,13 @@ UID:UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Cont
 DESCRIPTION:https://atcoder.jp/contests/abc489
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:AtCoder Heuristic Contest 076
+DTSTART:20261226T140000
+DTEND:20261226T180000
+UID:AtCoder Heuristic Contest 076
+DESCRIPTION:https://atcoder.jp/contests/ahc076
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)
 DTSTART:20261226T200000
 DTEND:20261226T214000

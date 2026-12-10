@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1796797712,
-    "refreshTimeCH": "2026-12-09 14:28:32",
+    "refreshTimeStamp": 1796897428,
+    "refreshTimeCH": "2026-12-10 18:10:28",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -10,14 +10,6 @@
         "leetcode"
     ],
     "contests": [
-        {
-            "oj": "luogu",
-            "name": "NOIP 2026 自测（官方数据）",
-            "stime": 1795843800,
-            "etime": 1796880600,
-            "dtime": 1036800,
-            "link": "https://www.luogu.com.cn/contest/376524"
-        },
         {
             "oj": "nowcoder",
             "name": "牛客练习赛161",
@@ -33,6 +25,14 @@
             "etime": 1797007800,
             "dtime": 8100,
             "link": "https://codeforces.com/contest/2295"
+        },
+        {
+            "oj": "luogu",
+            "name": "东北大学秦皇岛分校第十四届“图灵杯”程序设计竞赛",
+            "stime": 1797037200,
+            "etime": 1797055200,
+            "dtime": 18000,
+            "link": "https://www.luogu.com.cn/contest/378730"
         },
         {
             "oj": "luogu",
@@ -169,6 +169,14 @@
             "etime": 1798351200,
             "dtime": 162000,
             "link": "https://www.luogu.com.cn/contest/377095"
+        },
+        {
+            "oj": "atcoder",
+            "name": "AtCoder Heuristic Contest 076",
+            "stime": 1798264800,
+            "etime": 1798279200,
+            "dtime": 14400,
+            "link": "https://atcoder.jp/contests/ahc076"
         },
         {
             "oj": "atcoder",
