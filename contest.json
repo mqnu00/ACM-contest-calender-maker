@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1797075791,
-    "refreshTimeCH": "2026-12-12 19:43:11",
+    "refreshTimeStamp": 1797154058,
+    "refreshTimeCH": "2026-12-13 17:27:38",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -10,30 +10,6 @@
         "leetcode"
     ],
     "contests": [
-        {
-            "oj": "atcoder",
-            "name": "AtCoder Beginner Contest 488",
-            "stime": 1797076800,
-            "etime": 1797082800,
-            "dtime": 6000,
-            "link": "https://atcoder.jp/contests/abc488"
-        },
-        {
-            "oj": "luogu",
-            "name": "华东理工大学 2026 年程序设计竞赛新生赛（重现赛）",
-            "stime": 1797125400,
-            "etime": 1797139800,
-            "dtime": 14400,
-            "link": "https://www.luogu.com.cn/contest/378653"
-        },
-        {
-            "oj": "leetcode",
-            "name": "Weekly Contest 532",
-            "stime": 1797129000,
-            "etime": 1797134400,
-            "dtime": 5400,
-            "link": "https://leetcode.cn/contest/weekly-contest-532"
-        },
         {
             "oj": "luogu",
             "name": "第二届“⌬杯”蓝桥杯省赛模拟赛",
@@ -153,6 +129,14 @@
             "etime": 1798279200,
             "dtime": 14400,
             "link": "https://atcoder.jp/contests/ahc076"
+        },
+        {
+            "oj": "luogu",
+            "name": "「MROI」Round 2",
+            "stime": 1798266600,
+            "etime": 1798281000,
+            "dtime": 14400,
+            "link": "https://www.luogu.com.cn/contest/344674"
         },
         {
             "oj": "atcoder",
