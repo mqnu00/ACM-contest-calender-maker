@@ -13,19 +13,17 @@ TZOFFSETFROM:+0800
 TZOFFSETTO:+0800
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:2026-2027 ICPC\, NERC\, Northern Eurasia Finals (Unrated\, Online 
- Mirror\, ICPC Rules\, Teams Preferred)
-DTSTART:20261213T160500
-DTEND:20261213T210500
-UID:2026-2027 ICPC\, NERC\, Northern Eurasia Finals (Unrated\, Online Mirr
- or\, ICPC Rules\, Teams Preferred)
-DESCRIPTION:https://codeforces.com/contest/2296
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Educational Codeforces Round 197 (Rated for Div. 2)
 DTSTART:20261214T223500
 DTEND:20261215T003500
 UID:Educational Codeforces Round 197 (Rated for Div. 2)
 DESCRIPTION:https://codeforces.com/contest/2293
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Codeforces Round 1141 (Div. 2)
+DTSTART:20261215T223500
+DTEND:20261216T003500
+UID:Codeforces Round 1141 (Div. 2)
+DESCRIPTION:https://codeforces.com/contest/2297
 END:VEVENT
 END:VCALENDAR
