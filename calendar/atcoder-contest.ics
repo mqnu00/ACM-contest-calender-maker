@@ -43,11 +43,18 @@ UID:AtCoder Grand Contest 081
 DESCRIPTION:https://atcoder.jp/contests/agc081
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:AtCoder Beginner Contest 491
+SUMMARY:AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)
 DTSTART:20270102T200000
 DTEND:20270102T214000
-UID:AtCoder Beginner Contest 491
+UID:AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)
 DESCRIPTION:https://atcoder.jp/contests/abc491
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)
+DTSTART:20270109T200000
+DTEND:20270109T214000
+UID:AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)
+DESCRIPTION:https://atcoder.jp/contests/abc492
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ALGO ARTIS Programming Contest 2027 January（AtCoder Regular Cont

@@ -26,4 +26,13 @@ DTEND:20261216T003500
 UID:Codeforces Round 1141 (Div. 2)
 DESCRIPTION:https://codeforces.com/contest/2297
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2026-2027 ICPC\, SWERC (Unrated\, Online Mirror\, ICPC Rules\, Tea
+ ms Preferred)
+DTSTART:20261220T170500
+DTEND:20261220T220500
+UID:2026-2027 ICPC\, SWERC (Unrated\, Online Mirror\, ICPC Rules\, Teams P
+ referred)
+DESCRIPTION:https://codeforces.com/contest/2299
+END:VEVENT
 END:VCALENDAR

@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1797241895,
-    "refreshTimeCH": "2026-12-14 17:51:35",
+    "refreshTimeStamp": 1797350149,
+    "refreshTimeCH": "2026-12-15 23:55:49",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -67,6 +67,14 @@
             "link": "https://www.luogu.com.cn/contest/294730"
         },
         {
+            "oj": "codeforces",
+            "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+            "stime": 1797757500,
+            "etime": 1797775500,
+            "dtime": 18000,
+            "link": "https://codeforces.com/contest/2299"
+        },
+        {
             "oj": "luogu",
             "name": "【LGR-327-Div.4】洛谷入门赛 #55",
             "stime": 1797764400,
@@ -123,6 +131,14 @@
             "link": "https://atcoder.jp/contests/abc490"
         },
         {
+            "oj": "leetcode",
+            "name": "Weekly Contest 534",
+            "stime": 1798338600,
+            "etime": 1798344000,
+            "dtime": 5400,
+            "link": "https://leetcode.cn/contest/weekly-contest-534"
+        },
+        {
             "oj": "atcoder",
             "name": "AtCoder Grand Contest 081",
             "stime": 1798372800,
@@ -139,12 +155,36 @@
             "link": "https://www.luogu.com.cn/contest/363450"
         },
         {
+            "oj": "luogu",
+            "name": "ケロシ生誕祭 2027",
+            "stime": 1798761600,
+            "etime": 1799064000,
+            "dtime": 302400,
+            "link": "https://www.luogu.com.cn/contest/358657"
+        },
+        {
             "oj": "atcoder",
-            "name": "AtCoder Beginner Contest 491",
+            "name": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
             "stime": 1798891200,
             "etime": 1798897200,
             "dtime": 6000,
             "link": "https://atcoder.jp/contests/abc491"
+        },
+        {
+            "oj": "leetcode",
+            "name": "Biweekly Contest 199",
+            "stime": 1798900200,
+            "etime": 1798905600,
+            "dtime": 5400,
+            "link": "https://leetcode.cn/contest/biweekly-contest-199"
+        },
+        {
+            "oj": "atcoder",
+            "name": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
+            "stime": 1799496000,
+            "etime": 1799502000,
+            "dtime": 6000,
+            "link": "https://atcoder.jp/contests/abc492"
         },
         {
             "oj": "atcoder",
