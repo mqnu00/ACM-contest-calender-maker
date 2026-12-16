@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1797350149,
-    "refreshTimeCH": "2026-12-15 23:55:49",
+    "refreshTimeStamp": 1797414150,
+    "refreshTimeCH": "2026-12-16 17:42:30",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -10,22 +10,6 @@
         "leetcode"
     ],
     "contests": [
-        {
-            "oj": "codeforces",
-            "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
-            "stime": 1797258900,
-            "etime": 1797266100,
-            "dtime": 7200,
-            "link": "https://codeforces.com/contest/2293"
-        },
-        {
-            "oj": "codeforces",
-            "name": "Codeforces Round 1141 (Div. 2)",
-            "stime": 1797345300,
-            "etime": 1797352500,
-            "dtime": 7200,
-            "link": "https://codeforces.com/contest/2297"
-        },
         {
             "oj": "nowcoder",
             "name": "牛客小白月赛142",
@@ -99,6 +83,38 @@
             "link": "https://atcoder.jp/contests/abc489"
         },
         {
+            "oj": "codeforces",
+            "name": "Codeforces Round 1142 (Div. 1)",
+            "stime": 1797950100,
+            "etime": 1797960900,
+            "dtime": 10800,
+            "link": "https://codeforces.com/contest/2302"
+        },
+        {
+            "oj": "codeforces",
+            "name": "Codeforces Round 1142 (Div. 2)",
+            "stime": 1797950100,
+            "etime": 1797960900,
+            "dtime": 10800,
+            "link": "https://codeforces.com/contest/2303"
+        },
+        {
+            "oj": "codeforces",
+            "name": "Codeforces Round 1142 (Div. 3)",
+            "stime": 1797950100,
+            "etime": 1797960900,
+            "dtime": 10800,
+            "link": "https://codeforces.com/contest/2304"
+        },
+        {
+            "oj": "codeforces",
+            "name": "Codeforces Round (Div. 3)",
+            "stime": 1798122900,
+            "etime": 1798131900,
+            "dtime": 9000,
+            "link": "https://codeforces.com/contest/2305"
+        },
+        {
             "oj": "luogu",
             "name": "Aboi Round 4 / 1225 欢乐赛！",
             "stime": 1798189200,
@@ -129,6 +145,14 @@
             "etime": 1798292400,
             "dtime": 6000,
             "link": "https://atcoder.jp/contests/abc490"
+        },
+        {
+            "oj": "codeforces",
+            "name": "Codeforces Round (Div. 2)",
+            "stime": 1798295700,
+            "etime": 1798302900,
+            "dtime": 7200,
+            "link": "https://codeforces.com/contest/2300"
         },
         {
             "oj": "leetcode",
