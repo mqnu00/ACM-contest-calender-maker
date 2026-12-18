@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1797473022,
-    "refreshTimeCH": "2026-12-17 10:03:42",
+    "refreshTimeStamp": 1797556517,
+    "refreshTimeCH": "2026-12-18 09:15:17",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -107,6 +107,14 @@
             "link": "https://codeforces.com/contest/2304"
         },
         {
+            "oj": "luogu",
+            "name": "【咕值赛】想获得红名作为圣诞礼物吗？",
+            "stime": 1798092000,
+            "etime": 1798106400,
+            "dtime": 14400,
+            "link": "https://www.luogu.com.cn/contest/376318"
+        },
+        {
             "oj": "codeforces",
             "name": "Codeforces Round 1143 (Div. 3)",
             "stime": 1798122900,
@@ -171,6 +179,14 @@
             "link": "https://atcoder.jp/contests/agc081"
         },
         {
+            "oj": "codeforces",
+            "name": "Good Bye 2026",
+            "stime": 1798554900,
+            "etime": 1798565700,
+            "dtime": 10800,
+            "link": "https://codeforces.com/contest/2301"
+        },
+        {
             "oj": "luogu",
             "name": "Math×Girl³ Goodbye 2026!",
             "stime": 1798689600,
@@ -201,6 +217,14 @@
             "etime": 1798905600,
             "dtime": 5400,
             "link": "https://leetcode.cn/contest/biweekly-contest-199"
+        },
+        {
+            "oj": "codeforces",
+            "name": "Hello 2027",
+            "stime": 1799159700,
+            "etime": 1799170500,
+            "dtime": 10800,
+            "link": "https://codeforces.com/contest/2306"
         },
         {
             "oj": "atcoder",
