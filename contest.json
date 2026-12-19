@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1797556517,
-    "refreshTimeCH": "2026-12-18 09:15:17",
+    "refreshTimeStamp": 1797642086,
+    "refreshTimeCH": "2026-12-19 09:01:26",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -10,14 +10,6 @@
         "leetcode"
     ],
     "contests": [
-        {
-            "oj": "nowcoder",
-            "name": "牛客小白月赛142",
-            "stime": 1797591600,
-            "etime": 1797598800,
-            "dtime": 7200,
-            "link": "https://ac.nowcoder.com/acm/contest/145170"
-        },
         {
             "oj": "luogu",
             "name": "2026 年 WHFPC 武汉地区联合新生赛（重现赛）",
@@ -141,8 +133,8 @@
         {
             "oj": "luogu",
             "name": "「MROI」Round 2",
-            "stime": 1798266600,
-            "etime": 1798281000,
+            "stime": 1798264800,
+            "etime": 1798279200,
             "dtime": 14400,
             "link": "https://www.luogu.com.cn/contest/344674"
         },
@@ -227,6 +219,22 @@
             "link": "https://codeforces.com/contest/2306"
         },
         {
+            "oj": "luogu",
+            "name": "【LGR-325-Div.2】洛谷 1 月月赛 II &「LAOI」Round 7",
+            "stime": 1799474400,
+            "etime": 1799488800,
+            "dtime": 14400,
+            "link": "https://www.luogu.com.cn/contest/380132"
+        },
+        {
+            "oj": "luogu",
+            "name": "【LGR-325-Div.1】洛谷 1 月月赛 II &「LAOI」Round 7",
+            "stime": 1799474400,
+            "etime": 1799488800,
+            "dtime": 14400,
+            "link": "https://www.luogu.com.cn/contest/242442"
+        },
+        {
             "oj": "atcoder",
             "name": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
             "stime": 1799496000,
@@ -241,6 +249,14 @@
             "etime": 1799589600,
             "dtime": 7200,
             "link": "https://atcoder.jp/contests/arc235"
+        },
+        {
+            "oj": "luogu",
+            "name": "『Cyrene OI』Round 1",
+            "stime": 1800165600,
+            "etime": 1800181800,
+            "dtime": 16200,
+            "link": "https://www.luogu.com.cn/contest/336953"
         },
         {
             "oj": "atcoder",
