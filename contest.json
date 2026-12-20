@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1797642086,
-    "refreshTimeCH": "2026-12-19 09:01:26",
+    "refreshTimeStamp": 1797726653,
+    "refreshTimeCH": "2026-12-20 08:30:53",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -10,22 +10,6 @@
         "leetcode"
     ],
     "contests": [
-        {
-            "oj": "luogu",
-            "name": "2026 年 WHFPC 武汉地区联合新生赛（重现赛）",
-            "stime": 1797656400,
-            "etime": 1797674400,
-            "dtime": 18000,
-            "link": "https://www.luogu.com.cn/contest/376336"
-        },
-        {
-            "oj": "leetcode",
-            "name": "Biweekly Contest 198",
-            "stime": 1797690600,
-            "etime": 1797696000,
-            "dtime": 5400,
-            "link": "https://leetcode.cn/contest/biweekly-contest-198"
-        },
         {
             "oj": "leetcode",
             "name": "Weekly Contest 533",
@@ -101,9 +85,9 @@
         {
             "oj": "luogu",
             "name": "【咕值赛】想获得红名作为圣诞礼物吗？",
-            "stime": 1798092000,
-            "etime": 1798106400,
-            "dtime": 14400,
+            "stime": 1798095600,
+            "etime": 1798113600,
+            "dtime": 18000,
             "link": "https://www.luogu.com.cn/contest/376318"
         },
         {
@@ -163,6 +147,22 @@
             "link": "https://leetcode.cn/contest/weekly-contest-534"
         },
         {
+            "oj": "luogu",
+            "name": "【LGR-324-Div.2】洛谷 12 月月赛 IV & AOI Round 1",
+            "stime": 1798351200,
+            "etime": 1798365600,
+            "dtime": 14400,
+            "link": "https://www.luogu.com.cn/contest/380424"
+        },
+        {
+            "oj": "luogu",
+            "name": "【LGR-324-Div.1】洛谷 12 月月赛 IV & AOI Round 1",
+            "stime": 1798351200,
+            "etime": 1798365600,
+            "dtime": 14400,
+            "link": "https://www.luogu.com.cn/contest/150897"
+        },
+        {
             "oj": "atcoder",
             "name": "AtCoder Grand Contest 081",
             "stime": 1798372800,
@@ -193,6 +193,22 @@
             "etime": 1799064000,
             "dtime": 302400,
             "link": "https://www.luogu.com.cn/contest/358657"
+        },
+        {
+            "oj": "luogu",
+            "name": "【LGR-322-Div.2】洛谷 1 月月赛 I & WAOI R14",
+            "stime": 1798869600,
+            "etime": 1798884000,
+            "dtime": 14400,
+            "link": "https://www.luogu.com.cn/contest/381039"
+        },
+        {
+            "oj": "luogu",
+            "name": "【LGR-322-Div.1】洛谷 1 月月赛 I & WAOI R14",
+            "stime": 1798869600,
+            "etime": 1798887600,
+            "dtime": 18000,
+            "link": "https://www.luogu.com.cn/contest/319868"
         },
         {
             "oj": "atcoder",
@@ -230,8 +246,8 @@
             "oj": "luogu",
             "name": "【LGR-325-Div.1】洛谷 1 月月赛 II &「LAOI」Round 7",
             "stime": 1799474400,
-            "etime": 1799488800,
-            "dtime": 14400,
+            "etime": 1799492400,
+            "dtime": 18000,
             "link": "https://www.luogu.com.cn/contest/242442"
         },
         {
