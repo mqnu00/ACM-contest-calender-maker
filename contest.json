@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1797726653,
-    "refreshTimeCH": "2026-12-20 08:30:53",
+    "refreshTimeStamp": 1797814555,
+    "refreshTimeCH": "2026-12-21 08:55:55",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -10,54 +10,6 @@
         "leetcode"
     ],
     "contests": [
-        {
-            "oj": "leetcode",
-            "name": "Weekly Contest 533",
-            "stime": 1797733800,
-            "etime": 1797739200,
-            "dtime": 5400,
-            "link": "https://leetcode.cn/contest/weekly-contest-533"
-        },
-        {
-            "oj": "luogu",
-            "name": "【LGR-319-Div.2】洛谷 12 月月赛 III & CZOI Round 9",
-            "stime": 1797746400,
-            "etime": 1797760800,
-            "dtime": 14400,
-            "link": "https://www.luogu.com.cn/contest/294730"
-        },
-        {
-            "oj": "codeforces",
-            "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-            "stime": 1797757500,
-            "etime": 1797775500,
-            "dtime": 18000,
-            "link": "https://codeforces.com/contest/2299"
-        },
-        {
-            "oj": "luogu",
-            "name": "【LGR-327-Div.4】洛谷入门赛 #55",
-            "stime": 1797764400,
-            "etime": 1797771600,
-            "dtime": 7200,
-            "link": "https://www.luogu.com.cn/contest/379520"
-        },
-        {
-            "oj": "nowcoder",
-            "name": "牛客周赛 Round 175",
-            "stime": 1797764400,
-            "etime": 1797771600,
-            "dtime": 7200,
-            "link": "https://ac.nowcoder.com/acm/contest/145627"
-        },
-        {
-            "oj": "atcoder",
-            "name": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
-            "stime": 1797768000,
-            "etime": 1797774000,
-            "dtime": 6000,
-            "link": "https://atcoder.jp/contests/abc489"
-        },
         {
             "oj": "codeforces",
             "name": "Codeforces Round 1142 (Div. 1)",
@@ -85,9 +37,9 @@
         {
             "oj": "luogu",
             "name": "【咕值赛】想获得红名作为圣诞礼物吗？",
-            "stime": 1798095600,
-            "etime": 1798113600,
-            "dtime": 18000,
+            "stime": 1798106400,
+            "etime": 1798128000,
+            "dtime": 21600,
             "link": "https://www.luogu.com.cn/contest/376318"
         },
         {
@@ -193,6 +145,14 @@
             "etime": 1799064000,
             "dtime": 302400,
             "link": "https://www.luogu.com.cn/contest/358657"
+        },
+        {
+            "oj": "luogu",
+            "name": "「DBOI」Round 9：Happy 18th Birthday, Shunpower!",
+            "stime": 1798799400,
+            "etime": 1798808400,
+            "dtime": 9000,
+            "link": "https://www.luogu.com.cn/contest/376386"
         },
         {
             "oj": "luogu",
