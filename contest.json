@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1797814555,
-    "refreshTimeCH": "2026-12-21 08:55:55",
+    "refreshTimeStamp": 1797908570,
+    "refreshTimeCH": "2026-12-22 11:02:50",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -59,6 +59,14 @@
             "link": "https://www.luogu.com.cn/contest/377095"
         },
         {
+            "oj": "nowcoder",
+            "name": "牛客挑战赛95",
+            "stime": 1798196400,
+            "etime": 1798207200,
+            "dtime": 10800,
+            "link": "https://ac.nowcoder.com/acm/contest/146161"
+        },
+        {
             "oj": "atcoder",
             "name": "AtCoder Heuristic Contest 076",
             "stime": 1798264800,
@@ -115,6 +123,14 @@
             "link": "https://www.luogu.com.cn/contest/150897"
         },
         {
+            "oj": "nowcoder",
+            "name": "牛客周赛 Round 176",
+            "stime": 1798369200,
+            "etime": 1798376400,
+            "dtime": 7200,
+            "link": "https://ac.nowcoder.com/acm/contest/146164"
+        },
+        {
             "oj": "atcoder",
             "name": "AtCoder Grand Contest 081",
             "stime": 1798372800,
@@ -140,6 +156,14 @@
         },
         {
             "oj": "luogu",
+            "name": "【LGR-328-Div.1+2】洛谷 12 月月赛 V & FAOI Round 17：2026-2027 跨年赛",
+            "stime": 1798716600,
+            "etime": 1798734600,
+            "dtime": 18000,
+            "link": "https://www.luogu.com.cn/contest/296481"
+        },
+        {
+            "oj": "luogu",
             "name": "ケロシ生誕祭 2027",
             "stime": 1798761600,
             "etime": 1799064000,
@@ -153,6 +177,14 @@
             "etime": 1798808400,
             "dtime": 9000,
             "link": "https://www.luogu.com.cn/contest/376386"
+        },
+        {
+            "oj": "nowcoder",
+            "name": "牛客练习赛162",
+            "stime": 1798801200,
+            "etime": 1798810200,
+            "dtime": 9000,
+            "link": "https://ac.nowcoder.com/acm/contest/146190"
         },
         {
             "oj": "luogu",
@@ -185,6 +217,22 @@
             "etime": 1798905600,
             "dtime": 5400,
             "link": "https://leetcode.cn/contest/biweekly-contest-199"
+        },
+        {
+            "oj": "luogu",
+            "name": "『ANIME』Round 3",
+            "stime": 1798934400,
+            "etime": 1798952400,
+            "dtime": 18000,
+            "link": "https://www.luogu.com.cn/contest/380213"
+        },
+        {
+            "oj": "nowcoder",
+            "name": "牛客周赛 Round 177",
+            "stime": 1798974000,
+            "etime": 1798981200,
+            "dtime": 7200,
+            "link": "https://ac.nowcoder.com/acm/contest/146194"
         },
         {
             "oj": "codeforces",
