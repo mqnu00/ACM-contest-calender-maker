@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1797908570,
-    "refreshTimeCH": "2026-12-22 11:02:50",
+    "refreshTimeStamp": 1797991094,
+    "refreshTimeCH": "2026-12-23 09:58:14",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -10,30 +10,6 @@
         "leetcode"
     ],
     "contests": [
-        {
-            "oj": "codeforces",
-            "name": "Codeforces Round 1142 (Div. 1)",
-            "stime": 1797950100,
-            "etime": 1797960900,
-            "dtime": 10800,
-            "link": "https://codeforces.com/contest/2302"
-        },
-        {
-            "oj": "codeforces",
-            "name": "Codeforces Round 1142 (Div. 2)",
-            "stime": 1797950100,
-            "etime": 1797960900,
-            "dtime": 10800,
-            "link": "https://codeforces.com/contest/2303"
-        },
-        {
-            "oj": "codeforces",
-            "name": "Codeforces Round 1142 (Div. 3)",
-            "stime": 1797950100,
-            "etime": 1797960900,
-            "dtime": 10800,
-            "link": "https://codeforces.com/contest/2304"
-        },
         {
             "oj": "luogu",
             "name": "【咕值赛】想获得红名作为圣诞礼物吗？",
@@ -65,6 +41,14 @@
             "etime": 1798207200,
             "dtime": 10800,
             "link": "https://ac.nowcoder.com/acm/contest/146161"
+        },
+        {
+            "oj": "luogu",
+            "name": "2026 年中山大学程序设计竞赛（SYSUPC 2026）同步赛",
+            "stime": 1798250400,
+            "etime": 1798268400,
+            "dtime": 18000,
+            "link": "https://www.luogu.com.cn/contest/378886"
         },
         {
             "oj": "atcoder",
@@ -157,10 +141,18 @@
         {
             "oj": "luogu",
             "name": "【LGR-328-Div.1+2】洛谷 12 月月赛 V & FAOI Round 17：2026-2027 跨年赛",
-            "stime": 1798716600,
+            "stime": 1798714800,
             "etime": 1798734600,
-            "dtime": 18000,
+            "dtime": 19800,
             "link": "https://www.luogu.com.cn/contest/296481"
+        },
+        {
+            "oj": "nowcoder",
+            "name": "牛客2026跨年场",
+            "stime": 1798722000,
+            "etime": 1798733100,
+            "dtime": 11100,
+            "link": "https://ac.nowcoder.com/acm/contest/144751"
         },
         {
             "oj": "luogu",
@@ -220,11 +212,11 @@
         },
         {
             "oj": "luogu",
-            "name": "『ANIME』Round 3",
-            "stime": 1798934400,
-            "etime": 1798952400,
-            "dtime": 18000,
-            "link": "https://www.luogu.com.cn/contest/380213"
+            "name": "中国矿业大学(北京)第十一届程序设计公开赛重现赛",
+            "stime": 1798952400,
+            "etime": 1798966800,
+            "dtime": 14400,
+            "link": "https://www.luogu.com.cn/contest/379130"
         },
         {
             "oj": "nowcoder",
@@ -265,6 +257,14 @@
             "etime": 1799502000,
             "dtime": 6000,
             "link": "https://atcoder.jp/contests/abc492"
+        },
+        {
+            "oj": "luogu",
+            "name": "TBOI Round 4 & SHITPC 2026",
+            "stime": 1799539200,
+            "etime": 1799557200,
+            "dtime": 18000,
+            "link": "https://www.luogu.com.cn/contest/368685"
         },
         {
             "oj": "atcoder",
