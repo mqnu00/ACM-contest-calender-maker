@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1797991094,
-    "refreshTimeCH": "2026-12-23 09:58:14",
+    "refreshTimeStamp": 1798078591,
+    "refreshTimeCH": "2026-12-24 10:16:31",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -260,7 +260,7 @@
         },
         {
             "oj": "luogu",
-            "name": "TBOI Round 4 & SHITPC 2026",
+            "name": "TBOI Round 4 & STPC 2026",
             "stime": 1799539200,
             "etime": 1799557200,
             "dtime": 18000,
@@ -273,6 +273,14 @@
             "etime": 1799589600,
             "dtime": 7200,
             "link": "https://atcoder.jp/contests/arc235"
+        },
+        {
+            "oj": "atcoder",
+            "name": "AAL Contest 002: Interactive 24",
+            "stime": 1799640000,
+            "etime": 1799661600,
+            "dtime": 21600,
+            "link": "https://atcoder.jp/contests/aalc002"
         },
         {
             "oj": "luogu",
@@ -305,6 +313,14 @@
             "etime": 1801044000,
             "dtime": 14400,
             "link": "https://ac.nowcoder.com/acm/contest/143814"
+        },
+        {
+            "oj": "luogu",
+            "name": "【LGR-329-Div.3】洛谷基础赛 #44 & lnOI Round 2",
+            "stime": 1801375200,
+            "etime": 1801387800,
+            "dtime": 12600,
+            "link": "https://www.luogu.com.cn/contest/354312"
         },
         {
             "oj": "atcoder",
