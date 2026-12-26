@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1798164702,
-    "refreshTimeCH": "2026-12-25 10:11:42",
+    "refreshTimeStamp": 1798250556,
+    "refreshTimeCH": "2026-12-26 10:02:36",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -17,14 +17,6 @@
             "etime": 1798351200,
             "dtime": 162000,
             "link": "https://www.luogu.com.cn/contest/377095"
-        },
-        {
-            "oj": "nowcoder",
-            "name": "牛客挑战赛95",
-            "stime": 1798196400,
-            "etime": 1798207200,
-            "dtime": 10800,
-            "link": "https://ac.nowcoder.com/acm/contest/146161"
         },
         {
             "oj": "luogu",
@@ -193,6 +185,14 @@
             "etime": 1798905600,
             "dtime": 5400,
             "link": "https://leetcode.cn/contest/biweekly-contest-199"
+        },
+        {
+            "oj": "leetcode",
+            "name": "Weekly Contest 535",
+            "stime": 1798943400,
+            "etime": 1798948800,
+            "dtime": 5400,
+            "link": "https://leetcode.cn/contest/weekly-contest-535"
         },
         {
             "oj": "luogu",
