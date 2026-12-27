@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1798250556,
-    "refreshTimeCH": "2026-12-26 10:02:36",
+    "refreshTimeStamp": 1798333985,
+    "refreshTimeCH": "2026-12-27 09:13:05",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -17,46 +17,6 @@
             "etime": 1798351200,
             "dtime": 162000,
             "link": "https://www.luogu.com.cn/contest/377095"
-        },
-        {
-            "oj": "luogu",
-            "name": "2026 年中山大学程序设计竞赛（SYSUPC 2026）同步赛",
-            "stime": 1798250400,
-            "etime": 1798268400,
-            "dtime": 18000,
-            "link": "https://www.luogu.com.cn/contest/378886"
-        },
-        {
-            "oj": "atcoder",
-            "name": "AtCoder Heuristic Contest 076",
-            "stime": 1798264800,
-            "etime": 1798279200,
-            "dtime": 14400,
-            "link": "https://atcoder.jp/contests/ahc076"
-        },
-        {
-            "oj": "luogu",
-            "name": "「MROI」Round 2",
-            "stime": 1798264800,
-            "etime": 1798279200,
-            "dtime": 14400,
-            "link": "https://www.luogu.com.cn/contest/344674"
-        },
-        {
-            "oj": "atcoder",
-            "name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
-            "stime": 1798286400,
-            "etime": 1798292400,
-            "dtime": 6000,
-            "link": "https://atcoder.jp/contests/abc490"
-        },
-        {
-            "oj": "codeforces",
-            "name": "Codeforces Round 1144 (Div. 2)",
-            "stime": 1798295700,
-            "etime": 1798302900,
-            "dtime": 7200,
-            "link": "https://codeforces.com/contest/2300"
         },
         {
             "oj": "leetcode",
@@ -185,6 +145,14 @@
             "etime": 1798905600,
             "dtime": 5400,
             "link": "https://leetcode.cn/contest/biweekly-contest-199"
+        },
+        {
+            "oj": "luogu",
+            "name": "lkrqwq's Birthday Round",
+            "stime": 1798934400,
+            "etime": 1798963200,
+            "dtime": 28800,
+            "link": "https://www.luogu.com.cn/contest/381529"
         },
         {
             "oj": "leetcode",
