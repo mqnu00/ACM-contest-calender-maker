@@ -13,18 +13,18 @@ TZOFFSETFROM:+0800
 TZOFFSETTO:+0800
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:AtCoder Grand Contest 081
-DTSTART:20261227T200000
-DTEND:20261227T230000
-UID:AtCoder Grand Contest 081
-DESCRIPTION:https://atcoder.jp/contests/agc081
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)
 DTSTART:20270102T200000
 DTEND:20270102T214000
 UID:AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)
 DESCRIPTION:https://atcoder.jp/contests/abc491
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AtCoder Heuristic Contest 077
+DTSTART:20270109T140000
+DTEND:20270109T180000
+UID:AtCoder Heuristic Contest 077
+DESCRIPTION:https://atcoder.jp/contests/ahc077
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)
