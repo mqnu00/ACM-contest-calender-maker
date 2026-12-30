@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1798517274,
-    "refreshTimeCH": "2026-12-29 12:07:54",
+    "refreshTimeStamp": 1798597682,
+    "refreshTimeCH": "2026-12-30 10:28:02",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -10,14 +10,6 @@
         "leetcode"
     ],
     "contests": [
-        {
-            "oj": "codeforces",
-            "name": "Good Bye 2026",
-            "stime": 1798554900,
-            "etime": 1798565700,
-            "dtime": 10800,
-            "link": "https://codeforces.com/contest/2301"
-        },
         {
             "oj": "luogu",
             "name": "Math×Girl³ Goodbye 2026!",
@@ -137,6 +129,14 @@
             "etime": 1799170500,
             "dtime": 10800,
             "link": "https://codeforces.com/contest/2306"
+        },
+        {
+            "oj": "codeforces",
+            "name": "Codeforces Round 1145 (Div. 2)",
+            "stime": 1799332500,
+            "etime": 1799339700,
+            "dtime": 7200,
+            "link": "https://codeforces.com/contest/2307"
         },
         {
             "oj": "nowcoder",
