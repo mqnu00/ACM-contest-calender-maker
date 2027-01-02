@@ -1,6 +1,6 @@
 {
-    "refreshTimeStamp": 1798770537,
-    "refreshTimeCH": "2027-01-01 10:28:57",
+    "refreshTimeStamp": 1798856806,
+    "refreshTimeCH": "2027-01-02 10:26:46",
     "timezone": "utc+8",
     "OJType": [
         "codeforces",
@@ -25,22 +25,6 @@
             "etime": 1799064000,
             "dtime": 302400,
             "link": "https://www.luogu.com.cn/contest/358657"
-        },
-        {
-            "oj": "luogu",
-            "name": "「DBOI」Round 9：Happy 18th Birthday, Shunpower!",
-            "stime": 1798799400,
-            "etime": 1798808400,
-            "dtime": 9000,
-            "link": "https://www.luogu.com.cn/contest/376386"
-        },
-        {
-            "oj": "nowcoder",
-            "name": "牛客练习赛162",
-            "stime": 1798801200,
-            "etime": 1798810200,
-            "dtime": 9000,
-            "link": "https://ac.nowcoder.com/acm/contest/146190"
         },
         {
             "oj": "luogu",
